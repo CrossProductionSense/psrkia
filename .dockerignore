@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules
+.next
+data
+.git
+*.md
+!README.md
+**/node_modules
+**/.next
+**/.cache
+**/data
+**/*.db
+**/*.db-*
+**/.env*
